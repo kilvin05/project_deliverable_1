@@ -1,0 +1,24 @@
+Sample Terminal Transcript (you can paste/run and screenshot)
+
+mysh:/tmp$ pwd
+/tmp
+mysh:/tmp$ echo "Hello from my shell"
+Hello from my shell
+mysh:/tmp$ sleep 10 &
+[1] 34567 started in background
+mysh:/tmp$ jobs
+[1] 34567 Running  sleep 10
+mysh:/tmp$ touch notes.txt
+mysh:/tmp$ ls
+notes.txt
+mysh:/tmp$ cat notes.txt
+mysh:/tmp$ fg %1
+# (waits for sleep to finish)
+mysh:/tmp$ rm notes.txt
+mysh:/tmp$ mkdir testdir
+mysh:/tmp$ ls
+testdir
+mysh:/tmp$ rmdir testdir
+mysh:/tmp$ foobarbaz
+foobarbaz: [Errno 2] No such file or directory
+mysh:/tmp$ exit
